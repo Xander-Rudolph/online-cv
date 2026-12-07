@@ -21,7 +21,7 @@ window.RESUME = {
     enhancedPdf: "#enhanced"
   },
   summary:
-    "Kubernetes, Docker, and Helm expert with a strong aptitude for mentoring, processes, and collaborative problem-solving. Proven track record of optimizing and sustaining systems through automation at minimal cost. Anything can be automated. Experience across Azure and AWS — cloud, edge, and language agnostic — streamlining complex deployment processes while troubleshooting along the way.",
+    "Kubernetes, Docker, and Helm expert with a strong aptitude for mentoring, processes, and collaborative problem-solving. Proven track record of optimizing and sustaining systems through automation at minimal cost. Anything can be automated. Experience across Azure, AWS, and GCP — cloud, edge, and language agnostic — streamlining complex deployment processes while troubleshooting along the way. Builds MCP servers and LLM-powered tooling on both local and cloud-hosted models.",
   philosophy: "Anything can be automated.",
 
   // category keys used by the experience filter
@@ -144,6 +144,18 @@ window.RESUME = {
       link: "https://github.com/Mossworks-Labs",
       tagline: "Open-source MCP servers & infrastructure for AI-assisted content production",
       icon: "fa-flask"
+    },
+    {
+      title: "CarData",
+      link: "https://openshopmanual.github.io/cardata/",
+      tagline: "Open, crowd-sourced car repair manual — Astro static site, JSON API & MCP server so AI assistants can query it",
+      icon: "fa-car"
+    },
+    {
+      title: "Smarty Home",
+      link: "https://github.com/Xander-Rudolph/smarty-home",
+      tagline: "Helm umbrella chart for a self-hosted smart home on Kubernetes — Home Assistant, Frigate NVR & Mosquitto MQTT",
+      icon: "fa-house-signal"
     }
   ],
   projectsIntro:
@@ -160,12 +172,14 @@ window.RESUME = {
     { name: "Terraform", level: 93, cat: "iac" },
     { name: "Automation (Jenkins, Ansible…)", level: 93, cat: "cicd" },
     { name: "Azure", level: 90, cat: "cloud" },
-    { name: "Linux (Alpine, Debian, Ubuntu)", level: 90, cat: "platform" },
+    { name: "Linux (Alpine, Debian, Ubuntu)", level: 96, cat: "platform" },
+    { name: "MCP & LLMs (local + cloud)", level: 90, cat: "ai" },
     { name: "Atlassian Suite", level: 90, cat: "platform" },
     { name: "SQL (Postgres, MSSQL, RDS)", level: 85, cat: "lang" },
     { name: "Source Control (TFS/SVN/Git)", level: 80, cat: "cicd" },
     { name: "Reporting (Grafana, Prometheus)", level: 80, cat: "platform" },
-    { name: "AWS", level: 60, cat: "cloud" }
+    { name: "AWS", level: 60, cat: "cloud" },
+    { name: "GCP", level: 60, cat: "cloud" }
   ],
 
   contracts: [
