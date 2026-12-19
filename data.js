@@ -110,10 +110,22 @@ window.RESUME = {
 
   projects: [
     {
-      title: "MediaKube Redux",
-      link: "https://github.com/Xander-Rudolph/Mediakube-redux",
-      tagline: "Open-source Kubernetes cluster for media",
-      icon: "fa-cubes"
+      title: "Parareal Systems",
+      link: "https://github.com/Parareal-Systems",
+      tagline: "GitHub organization for self-hosted tools — talking characters, games & smart homes, with shared pipelines and its repos managed as Pulumi code",
+      icon: "fa-sitemap"
+    },
+    {
+      title: "Parley",
+      link: "https://parareal-systems.github.io/Parley/",
+      tagline: "Local-first server for talking characters — a local LLM, cloned voices & speech input behind one WebSocket protocol",
+      icon: "fa-comments"
+    },
+    {
+      title: "Table Top Assistant",
+      link: "https://parareal-systems.github.io/table-top-assistant/",
+      tagline: "Self-hosted tabletop RPG table — maps, rules, dice, voiced NPCs & a workshop to build campaigns",
+      icon: "fa-dice-d20"
     },
     {
       title: "Xanderu Helpers",
@@ -135,7 +147,7 @@ window.RESUME = {
     },
     {
       title: "Game Asset Engine",
-      link: "https://alex.rudolphhome.com/game-asset-engine/",
+      link: "https://parareal-systems.github.io/game-asset-engine/",
       tagline: "Open-source MCP server for AI-assisted asset production",
       icon: "fa-shapes"
     },
@@ -146,6 +158,12 @@ window.RESUME = {
       icon: "fa-flask"
     },
     {
+      title: "VibeSmiths",
+      link: "https://github.com/VibeSmiths",
+      tagline: "GitHub organization for AI tooling — a GPU voice-cloning service & a workspace for building MCP servers",
+      icon: "fa-microphone-lines"
+    },
+    {
       title: "CarData",
       link: "https://openshopmanual.github.io/cardata/",
       tagline: "Open, crowd-sourced car repair manual — Astro static site, JSON API & MCP server so AI assistants can query it",
@@ -153,7 +171,7 @@ window.RESUME = {
     },
     {
       title: "Smarty Home",
-      link: "https://github.com/Xander-Rudolph/smarty-home",
+      link: "https://github.com/Parareal-Systems/smarty-home",
       tagline: "Helm umbrella chart for a self-hosted smart home on Kubernetes — Home Assistant, Frigate NVR & Mosquitto MQTT",
       icon: "fa-house-signal"
     }
