@@ -184,6 +184,8 @@ window.RESUME = {
     { name: "SQL (Postgres, MSSQL, RDS)", level: 85, cat: "lang" },
     { name: "Source Control (TFS/SVN/Git)", level: 80, cat: "cicd" },
     { name: "Reporting (Grafana, Prometheus)", level: 80, cat: "platform" },
+    { name: "Product/Project Lifecycle Management", level: 80, cat: "platform" },
+    { name: "Networking", level: 70, cat: "platform" },
     { name: "AWS", level: 60, cat: "cloud" },
     { name: "GCP", level: 60, cat: "cloud" }
   ],
