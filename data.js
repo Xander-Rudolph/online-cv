@@ -111,19 +111,19 @@ window.RESUME = {
   projects: [
     {
       title: "Parareal Systems",
-      link: "https://parareal-systems.github.io/",
+      link: "https://parareal.systems/",
       tagline: "Self-hosted tools — talking characters, games & smart homes, with shared pipelines and its repos managed as Pulumi code",
       icon: "fa-sitemap"
     },
     {
       title: "Parley",
-      link: "https://parareal-systems.github.io/Parley/",
+      link: "https://parareal.systems/Parley/",
       tagline: "Local-first server for talking characters — a local LLM, cloned voices & speech input behind one WebSocket protocol",
       icon: "fa-comments"
     },
     {
       title: "Table Top Assistant",
-      link: "https://parareal-systems.github.io/table-top-assistant/",
+      link: "https://parareal.systems/table-top-assistant/",
       tagline: "Self-hosted tabletop RPG table — maps, rules, dice, voiced NPCs & a workshop to build campaigns",
       icon: "fa-dice-d20"
     },
@@ -141,7 +141,7 @@ window.RESUME = {
     },
     {
       title: "Game Asset Engine",
-      link: "https://parareal-systems.github.io/game-asset-engine/",
+      link: "https://parareal.systems/game-asset-engine/",
       tagline: "Open-source MCP server for AI-assisted asset production",
       icon: "fa-shapes"
     },
