@@ -111,8 +111,8 @@ window.RESUME = {
   projects: [
     {
       title: "Parareal Systems",
-      link: "https://github.com/Parareal-Systems",
-      tagline: "GitHub organization for self-hosted tools — talking characters, games & smart homes, with shared pipelines and its repos managed as Pulumi code",
+      link: "https://parareal-systems.github.io/",
+      tagline: "Self-hosted tools — talking characters, games & smart homes, with shared pipelines and its repos managed as Pulumi code",
       icon: "fa-sitemap"
     },
     {
@@ -134,12 +134,6 @@ window.RESUME = {
       icon: "fa-terminal"
     },
     {
-      title: "Hanwha Vision",
-      link: "https://github.com/htaic",
-      tagline: "Apache-licensed enterprise repos for GitHub Actions & Helm",
-      icon: "fa-building"
-    },
-    {
       title: "Athanor",
       link: "https://play.athanor.games",
       tagline: "Browser strategy game of alchemical guilds, heroes, and the Great Work — Flutter web, CI/CD deployed",
@@ -156,12 +150,6 @@ window.RESUME = {
       link: "https://github.com/Mossworks-Labs",
       tagline: "Open-source MCP servers & infrastructure for AI-assisted content production",
       icon: "fa-flask"
-    },
-    {
-      title: "VibeSmiths",
-      link: "https://github.com/VibeSmiths",
-      tagline: "GitHub organization for AI tooling — a GPU voice-cloning service & a workspace for building MCP servers",
-      icon: "fa-microphone-lines"
     },
     {
       title: "CarData",
@@ -196,6 +184,8 @@ window.RESUME = {
     { name: "SQL (Postgres, MSSQL, RDS)", level: 85, cat: "lang" },
     { name: "Source Control (TFS/SVN/Git)", level: 80, cat: "cicd" },
     { name: "Reporting (Grafana, Prometheus)", level: 80, cat: "platform" },
+    { name: "Product/Project Lifecycle Management", level: 80, cat: "platform" },
+    { name: "Networking", level: 70, cat: "platform" },
     { name: "AWS", level: 60, cat: "cloud" },
     { name: "GCP", level: 60, cat: "cloud" }
   ],
