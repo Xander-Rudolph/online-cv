@@ -146,12 +146,6 @@ window.RESUME = {
       icon: "fa-shapes"
     },
     {
-      title: "Mossworks Labs",
-      link: "https://github.com/Mossworks-Labs",
-      tagline: "Open-source MCP servers & infrastructure for AI-assisted content production",
-      icon: "fa-flask"
-    },
-    {
       title: "CarData",
       link: "https://openshopmanual.github.io/cardata/",
       tagline: "Open, crowd-sourced car repair manual — Astro static site, JSON API & MCP server so AI assistants can query it",
@@ -162,6 +156,18 @@ window.RESUME = {
       link: "https://github.com/Parareal-Systems/smarty-home",
       tagline: "Helm umbrella chart for a self-hosted smart home on Kubernetes — Home Assistant, Frigate NVR & Mosquitto MQTT",
       icon: "fa-house-signal"
+    },
+    {
+      title: "Helm Charts",
+      link: "https://github.com/Xander-Rudolph/helm",
+      tagline: "Reusable Helm charts — Grafana, media servers (MediaKube) & a generic chart for practically any app (SwissServe)",
+      icon: "fa-dharmachakra"
+    },
+    {
+      title: "Trivy Scan",
+      link: "https://github.com/Xander-Rudolph/trivy-scan",
+      tagline: "GitHub Action that runs a Trivy vulnerability scan & adds a summary report to the workflow",
+      icon: "fa-shield-halved"
     }
   ],
   projectsIntro:
